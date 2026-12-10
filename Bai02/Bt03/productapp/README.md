@@ -2,7 +2,7 @@
 
 ## 1. Thông tin bài nộp
 - **Tên bài nộp:** ProductApp
-- **Link ứng dụng Expo Snack:** https://snack.expo.dev/@longnguyenthanh/productapp
+- **Link ứng dụng Expo Snack:https://snack.expo.dev/@longnguyenthanh/productapp
 
 ---
 

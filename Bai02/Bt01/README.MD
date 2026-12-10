@@ -26,7 +26,7 @@ const [isCompact, setIsCompact] = useState(false);
 ```
 
 **Hình ảnh giao diện mặc định:**
-[Kéo thả Ảnh 1 vào đây]
+![Giao diện mặc định](./ảnh/anh1.png)
 
 ---
 
@@ -49,7 +49,7 @@ const [isCompact, setIsCompact] = useState(false);
 ```
 
 **Hình ảnh sau khi chỉnh sửa thành phần bên trong Component & chuyển bố cục Thu gọn:**
-[Kéo thả Ảnh 2 vào đây]
+![Thay đổi thành phần bên trong](./ảnh/anh2.png)
 
 ---
 
@@ -62,4 +62,4 @@ Khi người dùng bật `Switch` Dark Mode (`isDark = true`) và chọn màu ch
 ```
 
 **Hình ảnh sau khi bật Dark Mode và đổi màu chủ đạo toàn ứng dụng:**
-[Kéo thả Ảnh 3 vào đây]
+![Đổi Dark Mode toàn bộ component](./ảnh/anh3.png)

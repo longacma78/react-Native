@@ -165,7 +165,7 @@ const totalQuantity = useSelector(selectTotalQuantity);
 - `const totalQuantity = useSelector(selectTotalQuantity);` trong `CartBadge`: Tự động lắng nghe tổng số lượng sản phẩm từ Redux để cập nhật con số màu đỏ trên biểu tượng giỏ hàng `🛒` ở mọi màn hình. Khi `totalQuantity === 0`, badge đổi sang màu xám (`styles.badgeEmpty`).
 
 #### Hình ảnh danh sách sản phẩm (`ProductCard`) và biểu tượng giỏ hàng (`CartBadge`):
-![Danh sách sản phẩm ProductCard và biểu tượng CartBadge](./ảnh/1.png)
+![Danh sách sản phẩm ProductCard và biểu tượng CartBadge](./ảnh/anh1.png)
 
 ---
 
@@ -201,7 +201,7 @@ const inCartItem = cartItems.find((item) => item.id === product.id);
 - `onPress={onGoToCart}`: Điều hướng người dùng sang màn hình giỏ hàng `CartScreen`.
 
 #### Hình ảnh màn hình chi tiết sản phẩm (`ProductDetail`):
-![Màn hình chi tiết sản phẩm - ProductDetail](./ảnh/2.png)
+![Màn hình chi tiết sản phẩm - ProductDetail](./ảnh/anh2.png)
 
 ---
 
@@ -277,11 +277,11 @@ const totalPrice = useSelector(selectTotalPrice);
 #### Hình ảnh giao diện giỏ hàng (`CartItem` & `CartSummary`):
 - **Khi hiển thị danh sách sản phẩm trong giỏ:**
 
-![Giao diện giỏ hàng với CartItem và CartSummary](./ảnh/3.png)
+![Giao diện giỏ hàng với CartItem và CartSummary](./ảnh/anh3.png)
 
 - **Sau khi tăng/giảm số lượng hoặc xóa sản phẩm (Thành tiền, tổng số lượng và tổng tiền tự động cập nhật):**
 
-![Thay đổi số lượng và tổng tiền tự động trong giỏ hàng](./ảnh/4.png)
+![Thay đổi số lượng và tổng tiền tự động trong giỏ hàng](./ảnh/anh4.png)
 
 ---
 
@@ -305,4 +305,4 @@ const handleConfirmOrder = () => {
 - `dispatch(clearCart())`: Xóa sạch giỏ hàng trong Redux sau khi đặt hàng thành công, giúp `CartBadge` trở về `0` khi quay lại mua sắm tiếp.
 
 #### Hình ảnh màn hình thanh toán giả lập & thông báo đặt hàng thành công:
-![Màn hình thanh toán giả lập và thông báo đặt hàng thành công](./ảnh/5.png)
+![Màn hình thanh toán giả lập và thông báo đặt hàng thành công](./ảnh/anh5.png)

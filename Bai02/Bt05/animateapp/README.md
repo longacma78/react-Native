@@ -2,7 +2,7 @@
 
 - **Sinh viên:** Nguyễn Thành Long
 - **Tên bài nộp:** `AnimateApp`
-- **Link ứng dụng từ Expo Snack:** [AnimateApp trên Expo Snack](DAN_LINK_SNACK_CUA_BAN_VAO_DAY)
+- **Link ứng dụng từ Expo Snack:https://snack.expo.dev/@longnguyenthanh/multiscreenapp
 
 ## 1. Cấu trúc các Component
 - `components/ProgressCard.js`: Thẻ hiển thị mục tiêu học tập, số chặng hoàn thành và thanh tiến độ chạy mượt bằng `Animated.timing` (thay đổi `width` từ `0%` → `100%`) kết hợp hiệu ứng nảy thẻ (`scale`).

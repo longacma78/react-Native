@@ -68,7 +68,7 @@ const navigation = {
 ```
 
 **Hình ảnh giao diện Trang chủ (`HomeScreen`):**
-![Giao diện Trang chủ](./ảnh/1.png)
+![Giao diện Trang chủ](./ảnh/anh1.png)
 
 ---
 
@@ -84,7 +84,7 @@ const navigation = {
 ```
 
 **Hình ảnh giao diện Danh sách (`ListScreen`):**
-![Giao diện Danh sách](./ảnh/2.png)
+![Giao diện Danh sách](./ảnh/anh2.png)
 
 ---
 
@@ -102,7 +102,7 @@ const navigation = {
 ```
 
 **Hình ảnh giao diện Chi tiết (`DetailScreen`):**
-![Giao diện Chi tiết](./ảnh/3.png)
+![Giao diện Chi tiết](./ảnh/anh3.png)
 
 ---
 
@@ -119,4 +119,4 @@ const navigation = {
 ```
 
 **Hình ảnh giao diện Cá nhân (`ProfileScreen`):**
-![Giao diện Cá nhân](./ảnh/4.png)
+![Giao diện Cá nhân](./ảnh/anh4.png)

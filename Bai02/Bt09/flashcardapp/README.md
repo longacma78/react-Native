@@ -82,7 +82,7 @@ const handlePressOut = () => {
 - `transform: [{ scale: scaleAnim }]`: Gắn giá trị tỷ lệ co giãn động vào thẻ `Animated.View` để giao diện thay đổi theo thời gian thực.
 
 #### Hình ảnh giao diện màn hình chọn bộ từ vựng (`DeckCard`):
-![Màn hình chọn bộ từ vựng - DeckCard](./ảnh/1.png)
+![Màn hình chọn bộ từ vựng - DeckCard](./ảnh/anh1.png)
 
 ---
 
@@ -144,11 +144,11 @@ const backOpacity = flipAnim.interpolate({
 #### Hình ảnh sự thay đổi giao diện khi lật thẻ (`Flashcard`):
 - **Mặt trước thẻ (Hiển thị từ tiếng Anh và phiên âm):**
 
-![Flashcard mặt trước - Tiếng Anh](./ảnh/2.png)
+![Flashcard mặt trước - Tiếng Anh](./ảnh/anh2.png)
 
 - **Mặt sau thẻ sau khi nhấn lật (Hiển thị nghĩa tiếng Việt và câu ví dụ):**
 
-![Flashcard mặt sau - Nghĩa tiếng Việt](./ảnh/3.png)
+![Flashcard mặt sau - Nghĩa tiếng Việt](./ảnh/anh3.png)
 
 ---
 
@@ -240,7 +240,7 @@ const widthInterpolate = progressAnim.interpolate({
 - `onPress={onPrev}` và `onPress={onNext}`: Lùi lại thẻ trước (`currentIndex - 1`) hoặc chuyển tới thẻ kế tiếp (`currentIndex + 1`; nếu đang ở thẻ cuối sẽ chuyển sang màn hình kết quả).
 
 #### Hình ảnh thay đổi giao diện tiến độ (`ProgressBar`), trạng thái thẻ và các nút (`StudyControls`):
-![Thay đổi ProgressBar và trạng thái StudyControls](./ảnh/4.png)
+![Thay đổi ProgressBar và trạng thái StudyControls](./ảnh/anh4.png)
 
 ---
 
@@ -307,7 +307,7 @@ return () => {
 - `{reviewCount > 0 && (...)}`: Hiển thị nút **"Ôn lại X từ cần ôn tập"** chỉ khi có ít nhất 1 thẻ được đánh dấu "Cần ôn tập", giúp lọc riêng các từ chưa thuộc để học lại.
 
 #### Hình ảnh giao diện hiệu ứng hoàn thành bộ từ (`ResultSummary`):
-![Màn hình hiệu ứng hoàn thành bộ từ - ResultSummary](./ảnh/5.png)
+![Màn hình hiệu ứng hoàn thành bộ từ - ResultSummary](./ảnh/anh5.png)
 
 ---
 

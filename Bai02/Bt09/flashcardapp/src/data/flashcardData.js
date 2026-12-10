@@ -1,0 +1,38 @@
+export const DECKS = [
+  {
+    id: 'deck-1',
+    title: 'Công nghệ thông tin',
+    description: '10 từ vựng tiếng Anh chuyên ngành lập trình',
+    color: '#4F46E5',
+    cards: [
+      { id: '1', english: 'Algorithm', phonetic: '/ˈæl.ɡə.rɪ.ðəm/', vietnamese: 'Thuật toán', example: 'We need a faster sorting algorithm.' },
+      { id: '2', english: 'Component', phonetic: '/kəmˈpəʊ.nənt/', vietnamese: 'Thành phần', example: 'React apps are built using components.' },
+      { id: '3', english: 'Asynchronous', phonetic: '/eɪˈsɪŋ.krə.nəs/', vietnamese: 'Bất đồng bộ', example: 'API calls are usually asynchronous.' },
+      { id: '4', english: 'Repository', phonetic: '/rɪˈpɒz.ɪ.tər.i/', vietnamese: 'Kho lưu trữ mã nguồn', example: 'Push your code to the GitHub repository.' },
+      { id: '5', english: 'Animation', phonetic: '/ˌæn.ɪˈmeɪ.ʃən/', vietnamese: 'Hiệu ứng chuyển động', example: 'Use Animated API for smooth animations.' },
+      { id: '6', english: 'Interface', phonetic: '/ˈɪn.tə.feɪs/', vietnamese: 'Giao diện', example: 'The user interface is very clean.' },
+      { id: '7', english: 'Database', phonetic: '/ˈdeɪ.tə.beɪs/', vietnamese: 'Cơ sở dữ liệu', example: 'User data is stored in the database.' },
+      { id: '8', english: 'Debug', phonetic: '/ˌdiːˈbʌɡ/', vietnamese: 'Gỡ lỗi', example: 'I spent an hour trying to debug the app.' },
+      { id: '9', english: 'Deployment', phonetic: '/dɪˈplɔɪ.mənt/', vietnamese: 'Triển khai ứng dụng', example: 'The deployment process took five minutes.' },
+      { id: '10', english: 'Framework', phonetic: '/ˈfreɪm.wɜːk/', vietnamese: 'Khung phát triển', example: 'React Native is a popular mobile framework.' },
+    ],
+  },
+  {
+    id: 'deck-2',
+    title: 'Giao tiếp hằng ngày',
+    description: '10 từ vựng thông dụng trong đời sống',
+    color: '#059669',
+    cards: [
+      { id: '11', english: 'Resilient', phonetic: '/rɪˈzɪl.i.ənt/', vietnamese: 'Kiên cường, bền bỉ', example: 'She is resilient in difficult times.' },
+      { id: '12', english: 'Consistency', phonetic: '/kənˈsɪs.tən.si/', vietnamese: 'Sự kiên trì, nhất quán', example: 'Consistency is the key to learning.' },
+      { id: '13', english: 'Opportunity', phonetic: '/ˌɒp.əˈtʃuː.nə.ti/', vietnamese: 'Cơ hội', example: 'This job is a great opportunity.' },
+      { id: '14', english: 'Enthusiasm', phonetic: '/ɪnˈθjuː.zi.æz.əm/', vietnamese: 'Sự nhiệt huyết', example: 'He works with great enthusiasm.' },
+      { id: '15', english: 'Achieve', phonetic: '/əˈtʃiːv/', vietnamese: 'Đạt được, gặt hái', example: 'You can achieve your goals.' },
+      { id: '16', english: 'Confidence', phonetic: '/ˈkɒn.fɪ.dəns/', vietnamese: 'Sự tự tin', example: 'Practice builds your confidence.' },
+      { id: '17', english: 'Challenge', phonetic: '/ˈtʃæl.ɪndʒ/', vietnamese: 'Thử thách', example: 'Every challenge brings growth.' },
+      { id: '18', english: 'Creative', phonetic: '/kriˈeɪ.tɪv/', vietnamese: 'Sáng tạo', example: 'She has a very creative mind.' },
+      { id: '19', english: 'Schedule', phonetic: '/ˈʃed.juːl/', vietnamese: 'Lịch trình', example: 'Let me check my schedule.' },
+      { id: '20', english: 'Supportive', phonetic: '/səˈpɔː.tɪv/', vietnamese: 'Hay giúp đỡ, ủng hộ', example: 'My teammates are very supportive.' },
+    ],
+  },
+];

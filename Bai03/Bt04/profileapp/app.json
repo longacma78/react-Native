@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "ProfileApp",
+    "slug": "profile-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1D4ED8"
+    },
+    "web": {
+      "name": "ProfileApp",
+      "themeColor": "#1D4ED8",
+      "backgroundColor": "#F1F5F9"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
